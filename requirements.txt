@@ -1,0 +1,4 @@
+translate==3.6.1
+pyttsx3==2.90
+langdetect==1.0.9
+tk==0.1.0
